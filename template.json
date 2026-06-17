@@ -1,0 +1,16 @@
+{
+    "id": "royal-wedding",
+    "name": "دعوة زفاف ملكية",
+    "version": "1.0.0",
+    "html": "index.html",
+    "css": "style.css",
+    "fields": [
+        {
+            "maxLength": 120,
+            "required": true,
+            "type": "text",
+            "label": "الاسم",
+            "key": "name"
+        }
+    ]
+}

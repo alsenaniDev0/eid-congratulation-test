@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Beiruti:wght@200..900&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.eid-card {
+    position: relative;
+    width: min(100%, 430px);
+    aspect-ratio: 736 / 1308;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.name {
+    position: absolute;
+    top: 71.8%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 38%;
+    text-align: center;
+    font-family: 'Tajawal', sans-serif;
+    font-size: clamp(14px, 4vw, 24px);
+    font-weight: 600;
+    color: #173b49;
+}
